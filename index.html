@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Jogo dos Botões</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="container">
+      <h1 class="title">Responda corretamente:</h1>
+      <p class="subtitle">Quem ama mais?</p>
+
+      <div class="game-area">
+        <button id="btn-win" class="btn btn-color">
+          Ariel
+        </button>
+
+        <button id="btn-escape" class="btn btn-color">Akiane</button>
+      </div>
+
+      <div id="message" class="message hidden"></div>
+      <button id="reset-btn" class="btn btn-blue hidden">
+        🔄 Jogar Novamente
+      </button>
+    </div>
+
+    <!-- Confetti Canvas -->
+    <canvas id="confetti"></canvas>
+
+    <script src="script.js"></script>
+  </body>
+</html>
